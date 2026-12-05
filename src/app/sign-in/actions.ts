@@ -30,7 +30,7 @@ export async function sendSignInLink(email: string, next?: string, captchaToken?
   const supabase = await createClient();
   const h = await headers();
   // Server actions invoked from the browser carry an Origin header — this is how the
-  // callback URL is correct for both localhost:3001 and whatever the Demo/Production
+  // callback URL is correct for both localhost:4104 and whatever the Demo/Production
   // deploy's real origin is, without a hardcoded site-URL env var.
   const origin = h.get("origin");
   if (!origin) return { ok: false, error: "Could not determine the site address — try again, or reload the page first." };
